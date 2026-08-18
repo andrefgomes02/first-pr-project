@@ -1,6 +1,6 @@
 # My Awesome Project
 
-This is my firs project! It's a simple demonstation of a Node.js application.
+This is my first project! It's a simple demonstration of a Node.js application.
 
 ## Features
 
